@@ -1,0 +1,38 @@
+git lo linux commands use chestaru 10 commands mkdir(make directory) folder creation
+1)file creation touch command and file name(creation only )
+2)vim file name (file open cheyadaniki) i(insert) x=a+b save means(escap:) exit means(q) file(!)force close exxlametary. :w(write mode,save) :wq(save and exit)
+cat file name(file lo unde datanu print cheyadaniki)
+3)ls list(files emunnay chudadaniki)
+4)ls-ltr(l-long,t-time,r-reverse) (first d means directory -means file) (user,r,w,ex),(gruop,others -read,exi)
+5)ls-a (hidden files)
+6)pwd (present working directory) current working directory
+7)cd (change directory) one place to another place(to change the path)
+8)cd .. (to move back to previous path)
+9)rm svk(remove)rm file name(to delete file/folder) 
+(rm-rf file name)immediate action.(recursive delete force)
+10)rmdir folder name,rmdir-remove directory
+11)man ls (list)(pirticular command)
+12)chmod 777 file name(change mode)
+7= 4(read)+2(write)+1(exicution)
+777= 7 group
+     7 user
+     7 others
+clear (total commands clear)
+git means(version controlling)
+git hub(storage)
+git bash
+repository
+git init (empty repository)(hidden file)
+(file transfer)
+gitbash
+file empty petti cheyali
+vim vaarahi (create)
+wq (save)
+status
+git add file name
+1)create empty repository:gitinit
+2) to add file into an empty repo: git add file-name
+3)to commit file :git commit -m '1st commit'
+4)git log(commit auther,  commit id,)
+5)cat (data printing)
+
